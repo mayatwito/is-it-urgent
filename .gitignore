@@ -1,0 +1,10 @@
+# Only submission files
+/*
+!/.gitignore
+!/README.md
+!/findings.md
+!/prompt.md
+!/is-it-urgent.ipynb
+!/messages.csv
+!/genesis_prompt.txt
+!/langsmith-experiments.png
